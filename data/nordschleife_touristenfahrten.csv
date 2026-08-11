@@ -1,0 +1,50 @@
+# Track sections for Assetto Corsa ks_nordschleife / touristenfahrten.
+#
+# Metres along aclog's track_distance column. 0 is the start/finish gantry;
+# the lap wraps at 20695 m. Note AC's tourist timing line is NOT here: it sits
+# at 17983 m, mid-Dottinger-Hohe, which is where lap_id increments.
+#
+# Boundaries are anchored to five landmarks measured from data/lap.csv:
+#   0 m     spline zero
+#   8050 m  Breidscheid  - elevation minimum of the whole lap
+#   11900 m Karussell    - 185 m held at 70-86 km/h, peak 2.51 g, elevation
+#                          flat at 76.4-77.0 m (the banked concrete plateau)
+#   12900 m Hohe Acht    - elevation maximum (peak 12950, braking zone 12979)
+#   17300 m Dottinger Hohe begins - last braking zone at 17249, flat out
+# Sections between anchors are interpolated from relative corner spacing and
+# are the least trustworthy part of this table. Recalibrate with:
+#   aclap -corners data/lap.csv
+id,name,start_distance,end_distance,anchored
+1,Start Straight,0,732,yes
+2,Hatzenbach,732,1952,no
+3,Hocheichen,1952,2439,no
+4,Quiddelbacher Hohe,2439,2683,no
+5,Flugplatz,2683,3171,no
+6,Kottenborn,3171,3537,no
+7,Schwedenkreuz,3537,4025,no
+8,Aremberg,4025,4757,no
+9,Fuchsrohre,4757,5611,no
+10,Adenauer Forst,5611,6220,no
+11,Metzgesfeld,6220,6952,no
+12,Kallenhard,6952,7684,no
+13,Wehrseifen,7684,8050,no
+14,Breidscheid,8050,8563,yes
+15,Bergwerk,8563,9590,no
+16,Kesselchen,9590,10873,no
+17,Klostertal,10873,11387,no
+18,Steilstrecke,11387,11900,no
+19,Karussell,11900,12900,yes
+20,Hohe Acht,12900,13378,yes
+21,Wippermann,13378,13857,no
+22,Eschbach,13857,14239,no
+23,Brunnchen,14239,14813,no
+24,Eiskurve,14813,15196,no
+25,Pflanzgarten,15196,15770,no
+26,Stefan Bellof S,15770,16152,no
+27,Schwalbenschwanz,16152,16535,no
+28,Kleines Karussell,16535,16822,no
+29,Galgenkopf,16822,17300,no
+30,Dottinger Hohe,17300,18906,yes
+31,Antoniusbuche,18906,19293,no
+32,Tiergarten,19293,19791,no
+33,Hohenrain,19791,20695,no
